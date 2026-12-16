@@ -1,0 +1,4 @@
+data:
+  task: personamem
+  root: data/personamem
+  max_docs: 50

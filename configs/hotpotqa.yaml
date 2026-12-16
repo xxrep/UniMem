@@ -1,0 +1,12 @@
+data:
+  task: hotpotqa
+  root: data/hotpotqa
+  max_docs: 50
+sft:
+  min_reward: 0.4
+grpo:
+  epochs: 8
+  reward: [em, f1]
+  lr: 1.0e-5
+  normalize_advantages: true
+  min_spread: 0.2

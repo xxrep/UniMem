@@ -1,0 +1,12 @@
+data:
+  task: locomo
+  root: data/locomo
+  max_docs: 100
+sft:
+  min_reward: 0.8
+grpo:
+  epochs: 8
+  reward: [f1]
+  lr: 1.0e-5
+  normalize_advantages: true
+  min_spread: 0.2
